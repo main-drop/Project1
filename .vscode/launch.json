@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/renthairath/Documents/SETEC1/C++/C++",
+      "program": "/Users/renthairath/Documents/SETEC1/C++/C++/build/Debug/outDebug"
+    }
+  ]
+}
